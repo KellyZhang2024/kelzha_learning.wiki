@@ -1,1 +1,1 @@
-Remember to compliment yourself every day. You're awesome!
+:blush:Remember to compliment yourself every day. You're awesome!:smile:
