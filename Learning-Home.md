@@ -57,3 +57,30 @@ __粗体__
 ```python
 def hello_world():
     print("Hello, World!")
+
+# 表情符号示例
+
+## 常用表情
+- 微笑：😊 或 `:blush:`
+- 大笑：😄 或 `:smile:`
+- 爱心眼：😍 或 `:heart_eyes:`
+- 酷：😎 或 `:sunglasses:`
+- 哭泣：😢 或 `:cry:`
+- 生气：😡 或 `:angry:`
+
+## 其他表情
+- 思考：🤔 或 `:thinking:`
+- 火箭：🚀 或 `:rocket:`
+- 星星：🌟 或 `:star2:`
+- 庆祝：🎉 或 `:tada:`
+- 红心：❤️ 或 `:heart:`
+
+## 动物表情
+- 猫：🐱 或 `:cat:`
+- 狗：🐶 或 `:dog:`
+
+## 自然与物体
+- 地球：🌍 或 `:earth_africa:`
+- 日历：📅 或 `:calendar:`
+- 图钉：📌 或 `:pushpin:`
+- 链接：🔗 或 `:link:`
